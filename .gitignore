@@ -1,0 +1,29 @@
+# Derleme ciktilari
+bin/
+obj/
+build/
+.gradle/
+.cxx/
+.externalNativeBuild/
+captures/
+out/
+.vs/
+.idea/
+*.iml
+*.user
+*.suo
+node_modules/
+# Arsiv yedekleri ve paketler
+*.zip
+*.rar
+*.7z
+*.apk
+*.aab
+# Gizli / makineye ozel
+local.properties
+*.keystore
+*.jks
+*.pfx
+.env
+*.env
+secrets.json
