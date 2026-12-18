@@ -19,20 +19,28 @@
     </header>
     <main class="doc">
       <h1>WearTvRemote — Privacy Policy</h1>
-      <div class="meta">Package: com.gven.weartvremote · Effective Date: 2026-11-24</div>
+      <div class="meta">Package: com.gven.weartvremote · Effective Date: 2026-12-13 (version 4.7.0)</div>
       
 <h2>1. Overview</h2>
 <p>WearTvRemote is designed to work strictly on your local Wi-Fi network. We do not operate external servers, require accounts, show ads, or collect analytics.</p>
 <h2>2. Locally Stored Data</h2>
 <ul>
   <li><strong>Saved TVs:</strong> TV names, local LAN IP addresses, brand types, MAC addresses (for Wake-on-LAN), and optional Sony PSK keys are stored strictly on your device.</li>
-  <li><strong>Settings &amp; Pro Status:</strong> Theme choices, haptic/rotary preferences, 3-day trial start date, and Pro unlock state are stored locally and synced solely between your paired Wear OS watch and Android phone via Google Play Services Wear Data Layer.</li>
+  <li><strong>Pairing keys:</strong> the token, client key or login that your TV issues after you accept its prompt or enter its code, a remote-control certificate kept in the Android Keystore (Android TV), and an ADB key pair (Fire TV, and Android TV when you turn on the optional ADB setting). They are kept in a separate private file, are never synced between your devices and are excluded from backups.</li>
+  <li><strong>Search and play history:</strong> the text you send to a TV from this app (the last 20 per TV) with the app it was typed in, and, on Android TV with the optional ADB setting on, the titles the TV played (the last 30 per TV). Kept only on the device where it was made, excluded from backups, and deleted when you clear it or remove the TV.</li>
+  <li><strong>Settings &amp; Pro Status:</strong> Theme choices, haptic/rotary preferences, 3-day trial start date, and Pro unlock state are stored locally.</li>
 </ul>
+<h2>2a. Phone ⇄ watch sync</h2>
+<p>When both apps are installed they exchange, through the Google Play Services Wear Data Layer, your TV list (names, IP addresses, brands, MAC addresses, Sony PSK), the trial start date, the Pro status, the TV's latest state (the app or channel on screen, volume, mute, standby, the TV's app list and, with ADB, the title playing) and which watch the free version runs on. Only apps signed with the same developer key on your paired devices can read this data. Pairing keys and search/play history are not synced.</p>
 <h2>3. Permissions</h2>
 <ul>
   <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>: Used exclusively to discover Smart TVs and send remote commands over your local Wi-Fi network.</li>
-  <li><code>VIBRATE</code>: Used for tactile haptic feedback on button presses and rotary actions.</li>
+  <li><code>VIBRATE</code> (watch): Used for tactile haptic feedback on button presses and rotary actions.</li>
+  <li><code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code> (phone): used only if you turn on "Stay connected in the background", to keep the connection to your own TV while the app is closed and to notify you of what opens on the TV. Off by default; the ongoing notification has a Stop button. No data leaves your local network.</li>
+  <li>TVs commonly present self-signed certificates on their local control port. The app accepts them only for private IPv4 addresses, never for internet hosts.</li>
 </ul>
+<h2>3a. Voice input</h2>
+<p>Voice search uses your device's own speech-recognition service. The recognised text is sent to your TV; the app does not record, receive or store audio. The speech service is governed by its provider's privacy policy.</p>
 <h2>4. Purchases</h2>
 <p>In-app purchases (<code>pro_lifetime_unlock</code>) are processed directly by Google Play Billing. We never see or store your payment information.</p>
 <h2>5. Contact</h2>
@@ -40,20 +48,28 @@
 
       <hr class="lang-sep" />
       <h1>WearTvRemote — Gizlilik Politikası</h1>
-      <div class="meta">Paket: com.gven.weartvremote · Yürürlük Tarihi: 24.11.2026</div>
+      <div class="meta">Paket: com.gven.weartvremote · Yürürlük Tarihi: 13.12.2026 (sürüm 4.7.0)</div>
       
 <h2>1. Genel Bakış</h2>
 <p>WearTvRemote yalnızca yerel Wi-Fi ağınız üzerinde çalışacak şekilde tasarlanmıştır. Harici sunucu kullanmaz, hesap istemez, reklam göstermez ve analiz verisi toplamaz.</p>
 <h2>2. Cihazda Yerel Saklanan Veriler</h2>
 <ul>
   <li><strong>Kayıtlı TV'ler:</strong> TV adları, yerel ağ IP adresleri, marka bilgisi, Wake-on-LAN için MAC adresi ve isteğe bağlı Sony PSK anahtarları yalnızca kendi cihazınızda saklanır.</li>
-  <li><strong>Ayarlar ve Pro Durumu:</strong> Tema seçimi, titreşim tercihleri, 3 günlük ücretsiz deneme başlangıcı ve Pro durumu yalnızca eşli saat ve telefonunuz arasında Google Play Services Wear Data Layer ile senkronize edilir.</li>
+  <li><strong>Eşleştirme anahtarları:</strong> TV'nizin onayından ya da kod girişinden sonra verdiği belirteç, istemci anahtarı veya oturum bilgisi; Android Keystore'da tutulan kumanda sertifikası (Android TV) ve ADB anahtar çifti (Fire TV; isteğe bağlı ADB ayarı açıksa Android TV). Ayrı bir özel dosyada tutulur, cihazlarınız arasında senkronlanmaz ve yedeklemeye dahil edilmez.</li>
+  <li><strong>Arama ve izleme geçmişi:</strong> bu uygulamadan TV'ye gönderdiğiniz metinler (TV başına son 20) ve yazıldığı uygulama; Android TV'de isteğe bağlı ADB ayarı açıksa TV'nin oynattığı başlıklar (TV başına son 30). Yalnızca oluştuğu cihazda tutulur, yedeklemeye dahil edilmez, sildiğinizde ya da TV'yi kaldırdığınızda silinir.</li>
+  <li><strong>Ayarlar ve Pro Durumu:</strong> Tema seçimi, titreşim tercihleri, 3 günlük ücretsiz deneme başlangıcı ve Pro durumu cihazda saklanır.</li>
 </ul>
+<h2>2a. Telefon ⇄ saat senkronu</h2>
+<p>İki uygulama da kuruluysa Google Play Services Wear Data Layer üzerinden şunları paylaşır: TV listeniz (adlar, IP adresleri, markalar, MAC adresleri, Sony PSK), deneme başlangıcı, Pro durumu, TV'nin son durumu (ekrandaki uygulama ya da kanal, ses, sessiz, bekleme, TV'nin uygulama listesi ve ADB ile oynatılan başlık) ve ücretsiz sürümün hangi saatte çalıştığı. Bu verileri yalnızca eşli cihazlarınızdaki, aynı geliştirici anahtarıyla imzalanmış uygulamalar okuyabilir. Eşleştirme anahtarları ve arama/izleme geçmişi senkronlanmaz.</p>
 <h2>3. İzinler</h2>
 <ul>
   <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>: Yalnızca yerel Wi-Fi ağınızdaki akıllı TV'leri bulmak ve kumanda komutları göndermek için kullanılır.</li>
-  <li><code>VIBRATE</code>: Tuş ve döner çerçeve titreşim geri bildirimi için kullanılır.</li>
+  <li><code>VIBRATE</code> (saat): Tuş ve döner çerçeve titreşim geri bildirimi için kullanılır.</li>
+  <li><code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code> (telefon): yalnızca "Arka planda bağlı kal"ı açarsanız, uygulama kapalıyken kendi TV'nizle bağlantıyı tutmak ve TV'de açılanları bildirmek için. Varsayılan kapalı; kalıcı bildirimde Durdur düğmesi var. Hiçbir veri yerel ağınızın dışına çıkmaz.</li>
+  <li>TV'ler yerel kontrol bağlantı noktasında çoğunlukla kendinden imzalı sertifika kullanır. Uygulama bunları yalnızca özel IPv4 adresleri için kabul eder, internet sunucuları için asla.</li>
 </ul>
+<h2>3a. Sesli giriş</h2>
+<p>Sesli arama cihazınızın kendi konuşma tanıma hizmetini kullanır. Tanınan metin TV'nize gönderilir; uygulama ses kaydetmez, almaz ya da saklamaz. Konuşma hizmeti, sağlayıcısının gizlilik politikasına tabidir.</p>
 <h2>4. Satın Alımlar</h2>
 <p>Uygulama içi satın alımlar (<code>pro_lifetime_unlock</code>) doğrudan Google Play Faturalandırma tarafından işlenir; ödeme bilgileriniz tarafımızca görülmez veya saklanmaz.</p>
 <h2>5. İletişim</h2>
